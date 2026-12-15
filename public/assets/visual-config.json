@@ -1,0 +1,14 @@
+{
+  "trailEmissiveIntensity": 0.6,
+  "trailGlowOpacity": 0.045,
+  "bloomStrength": 0.38,
+  "bikeModel": "/assets/bikes/tron-moto.glb",
+  "bikeTexture": "",
+  "trailEffectTexture": "",
+  "bikeScale": 1.0,
+  "arenaWidth": 160,
+  "arenaHeight": 110,
+  "movementStepMs": 60,
+  "bikeLength": 2.6,
+  "bikeRotationY": 180
+}
